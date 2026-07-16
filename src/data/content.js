@@ -70,22 +70,22 @@ export const services = [
   },
 ]
 
-export const projectFilters = ['All', 'React', 'Next.js', 'MERN', 'Other']
+export const projectFilters = ['All', 'React', 'Other']
 
 export const projects = [
-  {
-    name: 'E-Shop',
-    category: 'MERN',
-    desc: 'MERN stack e-commerce platform with an admin panel.',
-    tags: ['React', 'Node.js', 'MongoDB'],
-    demo: '#',
-    repo: '#',
-  },
+  // {
+  //   name: 'E-Shop',
+  //   category: 'MERN',
+  //   desc: 'MERN stack e-commerce platform with an admin panel.',
+  //   tags: ['React', 'Node.js', 'MongoDB'],
+  //   demo: '#',
+  //   repo: '#',
+  // },
   {
     name: 'FreshCart',
-    category: 'MERN',
+    category: 'React',
     desc: 'Grocery shopping web app with cart and authentication.',
-    tags: ['React', 'Node.js', 'Express'],
+    tags: ['React', 'Tailwind', 'Vite'],
     demo: '#',
     repo: '#',
   },
@@ -129,29 +129,30 @@ export const projects = [
     demo: '#',
     repo: '#',
   },
-  {
-    name: 'Notes App',
-    category: 'React',
-    desc: 'Create, edit and delete notes with ease.',
-    tags: ['React', 'Tailwind', 'Vite'],
-    demo: '#',
-    repo: '#',
-  },
+  // {
+  //   name: 'Notes App',
+  //   category: 'React',
+  //   desc: 'Create, edit and delete notes with ease.',
+  //   tags: ['React', 'Tailwind', 'Vite'],
+  //   demo: '#',
+  //   repo: '#',
+  // },
 ]
 
 export const timeline = [
   {
-    period: '2024 – Present',
-    title: 'Frontend Developer (Freelance)',
-    desc: 'Building web applications for clients across e-commerce, dashboards and marketing sites.',
+    period: '2024',
+    title: 'Frontend Development',
+    desc: 'Samarjun Tech - completed a 3-month intensive training program with internship.',
     tone: 'brand',
   },
   {
-    period: '2024',
-    title: 'Frontend Development Training',
-    desc: 'Samarjun Tech — completed a 3-month intensive training program.',
+    period: '2024 – Present',
+    title: 'Frontend Developer (Freelance)',
+    desc: 'Building web applications for clients across e-commerce, dashboards and marketing sites.',
     tone: 'brand-light',
   },
+
   {
     period: '2022 – Present',
     title: 'BSc. CSIT',
@@ -163,8 +164,10 @@ export const timeline = [
 export const certificates = [
   'Google Cybersecurity',
   'Frontend Development',
-  'Responsive Web Design',
-  'JavaScript Algorithms',
+  'Networking Bootcamp',
+  'Comptia Security+ (loading)',
+  // 'Responsive Web Design',
+  // 'JavaScript Algorithms',
 ]
 
 export const testimonials = [
