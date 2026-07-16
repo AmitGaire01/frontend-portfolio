@@ -74,7 +74,7 @@ export const projectFilters = ['All', 'React', 'Next.js', 'MERN', 'Other']
 
 export const projects = [
   {
-    name: 'WebBazaar',
+    name: 'E-Shop',
     category: 'MERN',
     desc: 'MERN stack e-commerce platform with an admin panel.',
     tags: ['React', 'Node.js', 'MongoDB'],
