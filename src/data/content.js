@@ -11,7 +11,7 @@ export const profile = {
   phone: '+977 9807445723',
   education: 'BSc. CSIT',
   availability: 'Open to Work / Freelance',
-  cvUrl: '#', // replace with a link to your CV / resume PDF
+  cvUrl: 'https://drive.google.com/file/d/1MX_1Nuu6J28Dgoc48fVzht_At6TdiQQJ/view?usp=sharing', // replace with a link to your CV / resume PDF
 }
 
 export const socials = [
