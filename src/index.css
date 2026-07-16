@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply font-sans bg-white text-ink-800 antialiased selection:bg-brand-200 selection:text-brand-900;
+  }
+  .dark body { @apply bg-ink-950 text-ink-100; }
+  h1, h2, h3, h4 { @apply font-display; }
+}
+
+@layer components {
+  /* The one gradient — used only on the name and primary CTAs */
+  .accent-text {
+    background: linear-gradient(100deg, #7c3aed 0%, #6d28d9 55%, #8b5cf6 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .accent-btn { background-image: linear-gradient(100deg, #7c3aed, #6d28d9); }
+  .accent-btn:hover { background-image: linear-gradient(100deg, #6d28d9, #5b21b6); }
+
+  .glass {
+    backdrop-filter: saturate(160%) blur(12px);
+    -webkit-backdrop-filter: saturate(160%) blur(12px);
+  }
+
+  .nav-link { position: relative; }
+  .nav-link::after {
+    content: ""; position: absolute; left: 0; bottom: -6px;
+    height: 2px; width: 0; background: #7c3aed; transition: width .28s ease;
+  }
+  .nav-link:hover::after, .nav-link.is-active::after { width: 100%; }
+
+  .no-bar::-webkit-scrollbar { display: none; }
+  .no-bar { -ms-overflow-style: none; scrollbar-width: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
