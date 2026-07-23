@@ -1,5 +1,7 @@
 // All editable site content lives here — change text, links and lists in one place.
 
+import freshcartImage from '../assets/freshcart.png'
+
 export const profile = {
   name: 'Amit Gaire',
   role: 'Frontend Developer',
@@ -86,8 +88,9 @@ export const projects = [
     category: 'React',
     desc: 'Grocery shopping web app with cart and authentication.',
     tags: ['React', 'Tailwind', 'Vite'],
-    demo: '#',
-    repo: '#',
+    demo: 'https://github.com/hemanta-2002/Fresh-Cart',
+    repo: 'https://github.com/hemanta-2002/Fresh-Cart',
+    image: freshcartImage,
   },
   // {
   //   name: 'Portfolio Website',
@@ -101,7 +104,7 @@ export const projects = [
     name: 'Movie App',
     category: 'React',
     desc: 'Search movies, view details and ratings.',
-    tags: ['React', 'API', 'CSS'],
+    tags: ['React', 'CSS'],
     demo: '#',
     repo: '#',
   },
@@ -111,7 +114,7 @@ export const projects = [
     desc: 'Real-time weather app with location search.',
     tags: ['JavaScript', 'API', 'CSS'],
     demo: '#',
-    repo: '#',
+    repo: '',
   },
   // {
   //   name: 'Blog Website',

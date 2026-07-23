@@ -18,15 +18,23 @@ function ProjectCard({ p }) {
       className="group rounded-2xl border border-ink-200 dark:border-white/10 bg-white dark:bg-ink-800/60 overflow-hidden hover:border-brand-400 hover:shadow-xl transition-all"
     >
       <div className="relative h-36 bg-ink-100 dark:bg-ink-900 overflow-hidden">
-        <svg
-          className="w-full h-full text-ink-200 dark:text-white/5"
-          preserveAspectRatio="none"
-          viewBox="0 0 200 100"
-          fill="currentColor"
-        >
-          <path d="M0 100 60 40l30 30 40-55 70 85z" />
-          <circle cx="150" cy="25" r="12" />
-        </svg>
+        {p.image ? (
+          <img
+            src={p.image}
+            alt={p.name}
+            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          />
+        ) : (
+          <svg
+            className="w-full h-full text-ink-200 dark:text-white/5"
+            preserveAspectRatio="none"
+            viewBox="0 0 200 100"
+            fill="currentColor"
+          >
+            <path d="M0 100 60 40l30 30 40-55 70 85z" />
+            <circle cx="150" cy="25" r="12" />
+          </svg>
+        )}
         <a
           href={p.demo}
           aria-label={`Open ${p.name} live demo`}
